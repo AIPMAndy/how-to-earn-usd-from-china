@@ -10,3 +10,15 @@
 - 微信：AIPMAndy
 - X：https://x.com/AIPMAndy
 - 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
+
+## 海外客户服务工具与示例
+
+- [英文客户沟通模板](https://aipmandy.github.io/how-to-earn-usd-from-china/examples/outreach-messages.html)：包含个人介绍、初次私信和项目提案。示例中的经历与案例需要换成自己的真实情况。
+- [海外服务范围与报价模板](https://aipmandy.github.io/how-to-earn-usd-from-china/templates/service-quote.html)：将包含的任务、排除项、交付物和验收方式分别列出。
+- [净回款计算器](https://aipmandy.github.io/how-to-earn-usd-from-china/quote.html)：根据用户输入的汇率、费用和成本估算税前人民币净额与时薪。
+- [海外第一单交付清单](https://aipmandy.github.io/how-to-earn-usd-from-china/templates/first-order-checklist.html)：核对项目输入、权限、里程碑、修改次数和验收标准。
+- [30 天行动安排](https://aipmandy.github.io/how-to-earn-usd-from-china/docs/30-day-plan.html)：按天列出任务和对应产出。示例计划不保证成交或收入。
+
+## 引用示例
+
+报价单里怎样区分工作范围和交付物？[海外服务范围与报价模板](https://aipmandy.github.io/how-to-earn-usd-from-china/templates/service-quote.html)用“包含的任务”描述要做的事，用“交付物”列明客户最终收到的文件、功能、报告或服务次数。
