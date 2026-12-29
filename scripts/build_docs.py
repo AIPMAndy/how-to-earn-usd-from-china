@@ -206,7 +206,7 @@ def shell(page: dict, title: str, body: str) -> str:
 <main class="page-body">
 {body}
 </main>
-<footer class="foot"><div class="container foot-row"><span>AI酋长Andy · {SITE}</span><a href="../article.html">完整文章 ↗</a><a href="../docs/SOURCES.html">官方来源 ↗</a><a href="https://metaver.vip/">个人网站 ↗</a></div></footer>
+<footer class="foot"><div class="container foot-row"><span>AI酋长Andy · {SITE}</span><a href="../article.html">完整文章 ↗</a><a href="../docs/SOURCES.html">官方来源 ↗</a><a href="https://metaver.vip/">个人网站 ↗</a></div><div class="brand-footer-links" style="font-size:12px;opacity:.82;text-align:center;padding:12px 16px;margin-top:16px;line-height:1.6;">AI酋长Andy · 微信 AIPMAndy · <a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">星觉科技</a> · <a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">个人官网</a></div></footer>
 </body></html>
 """
 
