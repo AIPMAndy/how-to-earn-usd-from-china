@@ -19,7 +19,7 @@
 
 ---
 
-**AI 酋长 Andy**  | 个人网站 [metaver.vip](https://metaver.vip/)  | 了解咨询与陪跑服务 [metaver.vip/services](https://metaver.vip/services)  | 微信 AIPMAndy
+**AI酋长Andy**  | 个人网站 [metaver.vip](https://metaver.vip/)  | 了解咨询与陪跑服务 [metaver.vip/services](https://metaver.vip/services)  | 微信 AIPMAndy
 
 ---
 更多资料见 [完整指南](../GUIDE.md)。

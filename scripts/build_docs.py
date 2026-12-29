@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://aipmandy.github.io/how-to-earn-usd-from-china/"
 SITE = "中国人赚美金保姆级攻略"
-AUTHOR = "AI 酋长 Andy"
+AUTHOR = "AI酋长Andy"
 
 # Markdown 源 → HTML 目标，以及页面元数据
 PAGES = [
@@ -201,12 +201,12 @@ def shell(page: dict, title: str, body: str) -> str:
 <script type="application/ld+json">{ld}</script>
 <link rel="stylesheet" href="../assets/site.css">
 </head><body>
-<nav class="navbar"><div class="container nav-inside"><a class="wordmark" href="../">AI酋长 Andy <span>美元收入攻略</span></a><div class="navlinks"><a href="../article.html">完整文章</a><a href="../docs/START-HERE.html">快速开始</a><a href="https://metaver.vip/">个人网站</a></div></div></nav>
+<nav class="navbar"><div class="container nav-inside"><a class="wordmark" href="../">AI酋长Andy <span>美元收入攻略</span></a><div class="navlinks"><a href="../article.html">完整文章</a><a href="../docs/START-HERE.html">快速开始</a><a href="https://metaver.vip/">个人网站</a></div></div></nav>
 <header class="simple-head"><div class="container"><span class="eyebrow">{page['eyebrow']}</span><h1>{html.escape(page['title'])}</h1></div></header>
 <main class="page-body">
 {body}
 </main>
-<footer class="foot"><div class="container foot-row"><span>AI酋长 Andy · {SITE}</span><a href="../article.html">完整文章 ↗</a><a href="../docs/SOURCES.html">官方来源 ↗</a><a href="https://metaver.vip/">个人网站 ↗</a></div></footer>
+<footer class="foot"><div class="container foot-row"><span>AI酋长Andy · {SITE}</span><a href="../article.html">完整文章 ↗</a><a href="../docs/SOURCES.html">官方来源 ↗</a><a href="https://metaver.vip/">个人网站 ↗</a></div></footer>
 </body></html>
 """
 

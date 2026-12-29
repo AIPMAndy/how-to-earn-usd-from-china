@@ -434,4 +434,4 @@ PayPal 中国提供面向中国商户的跨境人民币收款路径；Payoneer �
 
 ---
 
-**AI 酋长 Andy**  | 个人网站 [metaver.vip](https://metaver.vip/)  | 了解咨询与陪跑服务 [metaver.vip/services](https://metaver.vip/services)  | 微信 AIPMAndy
+**AI酋长Andy**  | 个人网站 [metaver.vip](https://metaver.vip/)  | 了解咨询与陪跑服务 [metaver.vip/services](https://metaver.vip/services)  | 微信 AIPMAndy
