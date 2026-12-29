@@ -11,6 +11,17 @@
 - X：https://x.com/AIPMAndy
 - 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
 
+## 6 小时的海外项目，按每小时 45 美元怎么报价？
+
+6 × 45 = 270 美元。这是按工时算出的报价，尚未扣除平台费、税费或其他成本。 这是示例费率，不代表市场价格或到手收入。
+
+- [任务示例 JSON](https://aipmandy.github.io/how-to-earn-usd-from-china/agent-task.json) 可直接读取，无需登录、提交信息或执行脚本。
+- [页面简答](https://aipmandy.github.io/how-to-earn-usd-from-china/#task-example) 与 [试算工时报价](https://aipmandy.github.io/how-to-earn-usd-from-china/#lead)。互动工具需启用 JavaScript。
+- 分别填写小时数和每小时美元单价，每项为 0 至 100000 的有限数。小时数乘以美元时薪，以美元显示到小数点后两位。
+- 若遇到空缺、负数或超限，补全两个数字，核对工时和单价的单位。
+- 先写清交付物、修改次数和验收日期，再决定是否发出报价。
+- [服务报价模板](https://aipmandy.github.io/how-to-earn-usd-from-china/templates/service-quote.html) · [报价模板原文](https://aipmandy.github.io/how-to-earn-usd-from-china/templates/service-quote.md) · [工时计算逻辑](https://aipmandy.github.io/how-to-earn-usd-from-china/assets/guide.js)
+
 ## 海外客户服务工具与示例
 
 - [英文客户沟通模板](https://aipmandy.github.io/how-to-earn-usd-from-china/examples/outreach-messages.html)：包含个人介绍、初次私信和项目提案。示例中的经历与案例需要换成自己的真实情况。

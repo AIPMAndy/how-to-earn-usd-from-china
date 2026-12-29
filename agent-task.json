@@ -1,0 +1,58 @@
+{
+  "product": "how-to-earn-usd-from-china",
+  "page": "https://aipmandy.github.io/how-to-earn-usd-from-china/#task-example",
+  "tool": "https://aipmandy.github.io/how-to-earn-usd-from-china/#lead",
+  "mode": "Public read-only example. Read this file without executing code. The web tool uses JavaScript. Do not submit anything or provide personal information.",
+  "question": {
+    "zh-CN": "6 小时的海外项目，按每小时 45 美元怎么报价？",
+    "en": "What should I quote for six hours at $45 per hour?"
+  },
+  "answer": {
+    "zh-CN": "6 × 45 = 270 美元。这是按工时算出的报价，尚未扣除平台费、税费或其他成本。",
+    "en": "6 × $45 = $270.00. This is the gross quote before platform fees, taxes or other costs."
+  },
+  "inputs": "分别填写小时数和每小时美元单价，每项为 0 至 100000 的有限数。",
+  "example": {
+    "input": {
+      "#rate0": 6,
+      "#rate1": 45
+    },
+    "output": {
+      "currency": "USD",
+      "gross": 270,
+      "display": "$270.00"
+    }
+  },
+  "result_selector": "#amount",
+  "method": "小时数乘以美元时薪，以美元显示到小数点后两位。",
+  "if_invalid": {
+    "condition": "空缺、负数或超限",
+    "recovery": "补全两个数字，核对工时和单价的单位。"
+  },
+  "limits": {
+    "zh-CN": "这是示例费率，不代表市场价格或到手收入。",
+    "en": "The example rate is illustrative. Net income will depend on actual costs."
+  },
+  "next": {
+    "zh-CN": "先写清交付物、修改次数和验收日期，再决定是否发出报价。",
+    "en": "Specify deliverables, revision limits and acceptance dates before sending any quote."
+  },
+  "action": {
+    "zh-CN": "试算工时报价",
+    "en": "Estimate a quote"
+  },
+  "sources": [
+    {
+      "title": "服务报价模板",
+      "url": "https://aipmandy.github.io/how-to-earn-usd-from-china/templates/service-quote.html"
+    },
+    {
+      "title": "报价模板原文",
+      "url": "https://aipmandy.github.io/how-to-earn-usd-from-china/templates/service-quote.md"
+    },
+    {
+      "title": "工时计算逻辑",
+      "url": "https://aipmandy.github.io/how-to-earn-usd-from-china/assets/guide.js"
+    }
+  ]
+}
